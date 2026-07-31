@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiểm tra</title>
+</head>
+<body>
+
+<script>
+    // Hỏi tuổi
+    let age = Number(prompt("Bạn bao nhiêu tuổi?"));
+
+    if (age <= 5) {
+        document.write("<h1>Xin lỗi, bạn phải trên 5 tuổi mới được vào!</h1>");
+    } else {
+
+        // Hỏi tên
+        let name = prompt("Bạn tên là gì?");
+        alert("Xin chào, " + name + "!");
+
+        // Câu hỏi 1
+        let q1 = (prompt("Jack có bỏ con không? (có/không)") || "")
+                    .trim()
+                    .toLowerCase();
+
+        // Câu hỏi 2
+        let q2 = (prompt("(tuan linh co sigma khong))") || "")
+                    .trim()
+                    .toLowerCase();
+
+        // Kiểm tra đáp án
+        if (q1 === "có" && q2 === "có") {
+            document.write("<h1>🎉 chua tay dau 🎉</h1>");
+        } else {
+            document.write("<h1>❌ Sai rồi!</h1>");
+        }
+    }
+</script>
+
+</body>
+</html>
